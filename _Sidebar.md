@@ -5,6 +5,7 @@
   * [golang](https://github.com/x893675/note/wiki/Programming-Languages%3A-golang)
   * [python](https://github.com/x893675/note/wiki/Programming-Languages%3A-python)
   * [C/C++](https://github.com/x893675/note/wiki/Programming-Languages%3A-C)
+  * [javascript](https://github.com/x893675/note/wiki/Programming-Languages%3A-js)
 * [linux常用操作记录](https://github.com/x893675/note/wiki/Linux-Opt)
   * [Centos](https://github.com/x893675/note/wiki/Linux-Opt%3A-Centos)
     * [docker](https://github.com/x893675/note/wiki/Linux-Opt%3A-Centos%3A-docker)
