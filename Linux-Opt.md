@@ -1,3 +1,23 @@
+- [ansible记录](#ansible记录)
+  - [shell模块运行sed和awk命令](#shell模块运行sed和awk命令)
+- [trouble shotting](#trouble-shotting)
+  - [虚拟机同步时间](#虚拟机同步时间)
+
+
+## ansible记录
+
+### shell模块运行sed和awk命令
+
+```shell
+- name: Get informations about disk percentage
+    shell: >
+      inxi -D | grep 'Total'| sed -e 's/.*(\(.*\)\ .*/\1/'
+    register: result
+
+- debug:
+    msg: "{{ result.stdout }}"
+```
+
 ## trouble shotting
 
 ### 虚拟机同步时间
