@@ -198,6 +198,18 @@ EOF
 
 4. 去掉节点的trant标签`kubectl taint nodes --all node-role.kubernetes.io/master-`
 
+5. 集群启动正常后kube-proxy默认使用iptables，先更改成ipvs(**通过kubeadm配置文件配置之后再研究**)
+
+   ```shell
+   kubectl get cm kube-proxy -n kube-system -o yaml | sed 's/mode: ""/mode: "ipvs"/' | kubectl apply -f -
+   
+   for i in $(kubectl get po -n kube-system | awk '/kube-proxy/ {print $1}'); do
+     kubectl delete po $i -n kube-system
+   done
+   
+   #执行ipvsadm -l可看到ipvs规则
+   ```
+
 ### 测试集群正常
 
 测试deployment文件如下，部署后通过curl clusterIP:port访问服务，查看网络是否正常
