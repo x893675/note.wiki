@@ -166,10 +166,18 @@ EOF
    rm -f crictl-$VERSION-linux-amd64.tar.gz
    ```
 
-8. 启动kubelet
+8. 配置kubelet
 
    ```shell
-   systemctl enable kubelet --now
+   cat > /etc/sysconfig/kubelet <<EOF
+   KUBELET_EXTRA_ARGS=--container-runtime=remote --cgroup-driver=systemd --container-runtime-endpoint='unix:///var/run/crio/crio.sock' --runtime-request-timeout=5m
+   EOF
+   ```
+
+9. 启动kubelet
+
+   ```shell
+   systemctl daemon-reload && systemctl enable kubelet --now
    ```
 
 ### 安装k8s
