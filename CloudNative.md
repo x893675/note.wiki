@@ -210,6 +210,16 @@ EOF
    #执行ipvsadm -l可看到ipvs规则
    ```
 
+6. 配置自动补全
+
+   ```shell
+   yum install -y bash-completion
+   
+   #重新进入shell
+   
+   source <(kubectl completion bash)
+   ```
+
 ### 测试集群正常
 
 测试deployment文件如下，部署后通过curl clusterIP:port访问服务，查看网络是否正常
@@ -250,5 +260,44 @@ spec:
       targetPort: 80
 ```
 
+## istio搭建
 
+使用istio版本为**istio-1.4.2**
 
+1. 下载istio
+
+   ```shell
+   curl -L https://istio.io/downloadIstio | sh -
+   ```
+
+2. 将istioctl添加值环境变量
+
+   ```shell
+   export PATH="$PATH:/root/istio-1.4.2/bin"
+   ```
+
+3. 安装前验证
+
+   ```shell
+   istioctl verify-install
+   ```
+
+4. 安装demo
+
+   ```shell
+   istioctl manifest apply --set profile=demo
+   ```
+
+5. 对namespace的pod自动注入需要加入label
+
+   ```shell
+   kubectl label namespace <namespace> istio-injection=enabled
+   ```
+
+6. 手动注入
+
+   ```shell
+   istioctl kube-inject -f <your-app-spec>.yaml | kubectl apply -f -
+   ```
+
+   
