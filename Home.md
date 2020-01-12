@@ -1,1 +1,20 @@
-Welcome to the note wiki!
+个人学习笔记记录...
+
+* [阅读笔记](https://github.com/x893675/note/wiki/Reading)
+  * [程序员修炼之道](https://github.com/x893675/note/wiki/Reading%3A-The-Pragmatic-Programmer)
+  * [代码整洁之道](https://github.com/x893675/note/wiki/Reading%3A-Clean-Code)
+* [编程语言学习](https://github.com/x893675/note/wiki/Programming-Languages)
+  * [golang](https://github.com/x893675/note/wiki/Programming-Languages%3A-golang)
+  * [rust](https://github.com/x893675/note/wiki/Programming-Languages%3A-rust)
+  * [python](https://github.com/x893675/note/wiki/Programming-Languages%3A-python)
+  * [C/C++](https://github.com/x893675/note/wiki/Programming-Languages%3A-C)
+  * [javascript](https://github.com/x893675/note/wiki/Programming-Languages%3A-js)
+* [linux常用操作记录](https://github.com/x893675/note/wiki/Linux-Opt)
+  * [Centos](https://github.com/x893675/note/wiki/Linux-Opt%3A-Centos)
+    * [docker](https://github.com/x893675/note/wiki/Linux-Opt%3A-Centos%3A-docker)
+    * [network](https://github.com/x893675/note/wiki/Linux-Opt%3A-Centos%3A-network)
+  * [shell](https://github.com/x893675/note/wiki/Linux-Opt%3A-shell)
+  * [git](https://github.com/x893675/note/wiki/Linux-Opt%3A-git)
+* [云原生&容器云](https://github.com/x893675/note/wiki/CloudNative)
+* [研究折腾..](https://github.com/x893675/note/wiki/Forbetterlife)
+* [游戏攻略](https://github.com/x893675/note/wiki/Game)

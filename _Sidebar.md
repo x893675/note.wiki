@@ -3,6 +3,7 @@
   * [代码整洁之道](https://github.com/x893675/note/wiki/Reading%3A-Clean-Code)
 * [编程语言学习](https://github.com/x893675/note/wiki/Programming-Languages)
   * [golang](https://github.com/x893675/note/wiki/Programming-Languages%3A-golang)
+  * [rust](https://github.com/x893675/note/wiki/Programming-Languages%3A-rust)
   * [python](https://github.com/x893675/note/wiki/Programming-Languages%3A-python)
   * [C/C++](https://github.com/x893675/note/wiki/Programming-Languages%3A-C)
   * [javascript](https://github.com/x893675/note/wiki/Programming-Languages%3A-js)
