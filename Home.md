@@ -16,7 +16,7 @@
   * [shell](https://github.com/x893675/note/wiki/Linux-Opt%3A-shell)
   * [git](https://github.com/x893675/note/wiki/Linux-Opt%3A-git)
 * [云原生&容器云](https://github.com/x893675/note/wiki/CloudNative)
-  * [harbor](https://github.com/x893675/note/wiki/CloudNativet%3A-Harbor)
+  * [harbor](https://github.com/x893675/note/wiki/CloudNative%3A-Harbor)
 * [微服务](https://github.com/x893675/note/wiki/MicroService)
 * [研究折腾..](https://github.com/x893675/note/wiki/Forbetterlife)
 * [游戏攻略](https://github.com/x893675/note/wiki/Game)
