@@ -17,6 +17,7 @@
   * [buildx](https://github.com/x893675/note/wiki/CloudNative%3A-buildx)
   * [harbor](https://github.com/x893675/note/wiki/CloudNative%3A-Harbor)
   * [drone](https://github.com/x893675/note/wiki/CloudNative%3A-drone)
+  * [nfs-sc](https://github.com/x893675/note/wiki/CloudNative%3A-nfs)
 * [微服务](https://github.com/x893675/note/wiki/MicroService)
 * [研究折腾..](https://github.com/x893675/note/wiki/Forbetterlife)
 * [游戏攻略](https://github.com/x893675/note/wiki/Game)
