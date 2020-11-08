@@ -15,6 +15,7 @@
     * [network](https://github.com/x893675/note/wiki/Linux-Opt%3A-Centos%3A-network)
   * [shell](https://github.com/x893675/note/wiki/Linux-Opt%3A-shell)
   * [git](https://github.com/x893675/note/wiki/Linux-Opt%3A-git)
+  * [vim](https://github.com/x893675/note/wiki/Linux-Opt%3A-vim)
 * [云原生&容器云](https://github.com/x893675/note/wiki/CloudNative)
   * [buildx](https://github.com/x893675/note/wiki/CloudNative%3A-buildx)
   * [harbor](https://github.com/x893675/note/wiki/CloudNative%3A-Harbor)
