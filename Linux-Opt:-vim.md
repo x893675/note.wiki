@@ -50,6 +50,7 @@
 |  d^  |       删到行首       |
 |  dG  |      删到文件尾      |
 | d1G  |      删到文件头      |
+|      |                      |
 
 ### 重复命令
 
@@ -146,3 +147,8 @@
 - `$INDEXgt`: 切换至第 `$INDEX` 个标签页。如果省略 `$INDEX`, 则切换至下一标签页。
 - `gT`: 切换至前一标签页。
 - `:tabs`: 列出所有打开的标签页。
+
+
+* https://zhuanlan.zhihu.com/p/76351681
+* https://zhuanlan.zhihu.com/p/57387830
+* https://zhuanlan.zhihu.com/p/68111471
