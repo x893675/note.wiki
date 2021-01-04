@@ -11,6 +11,7 @@
   * [Centos](https://github.com/x893675/note/wiki/Linux-Opt%3A-Centos)
     * [docker](https://github.com/x893675/note/wiki/Linux-Opt%3A-Centos%3A-docker)
     * [network](https://github.com/x893675/note/wiki/Linux-Opt%3A-Centos%3A-network)
+    * [openvpn](https://github.com/x893675/note/wiki/Linux-Opt%3A-Centos%3A-openvpn)
   * [shell](https://github.com/x893675/note/wiki/Linux-Opt%3A-shell)
   * [git](https://github.com/x893675/note/wiki/Linux-Opt%3A-git)
   * [vim](https://github.com/x893675/note/wiki/Linux-Opt%3A-vim)
