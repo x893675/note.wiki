@@ -111,11 +111,25 @@ TODO..
 
 TODO..
 
+### etcd 无法写入数据
+
+etcd 默认不会自动 compact，需要设置启动参数，或者通过命令进行compact，如果变更频繁建议设置，否则会导致空间和内存的浪费以及错误。Etcd v3 的默认的 backend quota 2GB，如果不 compact，boltdb 文件大小超过这个限制后，就会报错：`Error: etcdserver: mvcc: database space exceeded`，导致数据无法写入。
+
+解决办法:
+
+1. `etcdctl --endpoints http://localhost:2379  --write-out=table endpoint status`
+2. `etcdctl --endpoints http://localhost:2379  alarm list`
+3. `etcdctl --endpoints http://localhost:2379  --write-out=json endpoint status | egrep -o '"revision":[0-9]*' | egrep -o '[0-9]*'`
+4. `etcdctl --endpoints http://localhost:2379  compact 495214`
+5. `etcdctl --endpoints http://localhost:2379  defrag`
+6. `etcdctl --endpoints http://localhost:2379  --write-out=table endpoint status`
+7. `etcdctl --endpoints http://localhost:2379  alarm disarm`
+
+
 ### 参考链接
 
 * [etcd-op-guide-clustering](https://github.com/etcd-io/etcd/blob/master/Documentation/op-guide/clustering.md)
 * [etcd-runtime-configuration](https://github.com/etcd-io/etcd/blob/master/Documentation/op-guide/runtime-configuration.md)
 * [etcd-runtime-reconf-design](https://github.com/etcd-io/etcd/blob/master/Documentation/op-guide/runtime-reconf-design.md)
 * [etcd-doc](https://etcd.io/docs/v3.3.12/op-guide/runtime-configuration/#cluster-reconfiguration-operations)
-
-Close Issue: github.com/x893675/note#18
+* [etcd-guide](https://etcd.io/docs/v3.4/op-guide/maintenance/)
