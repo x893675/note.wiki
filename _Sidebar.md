@@ -17,7 +17,7 @@
   * [vim](https://github.com/x893675/note/wiki/Linux-Opt%3A-vim)
 * [云原生&容器云](https://github.com/x893675/note/wiki/CloudNative)
   * [buildx](https://github.com/x893675/note/wiki/CloudNative%3A-buildx)
-  * [nerdctl替代buildx](https://https://github.com/x893675/note/wiki/nerdctl替代buildx)
+  * [nerdctl替代buildx](https://https://github.com/x893675/note/wiki/nerdctl)
   * [harbor](https://github.com/x893675/note/wiki/CloudNative%3A-Harbor)
   * [drone](https://github.com/x893675/note/wiki/CloudNative%3A-drone)
   * [nfs-sc](https://github.com/x893675/note/wiki/CloudNative%3A-nfs)
